@@ -1,0 +1,179 @@
+* {
+  box-sizing: border-box;
+}
+
+body {
+  margin: 0;
+  font-family: system-ui, -apple-system, "Segoe UI", Roboto, "Helvetica Neue",
+    Arial, "Noto Sans JP", "Hiragino Kaku Gothic ProN", Meiryo, sans-serif;
+  background: #fff;
+  color: #111;
+}
+
+.wrap {
+  padding: 34px;
+}
+
+.title {
+  margin: 0 0 28px;
+  font-size: 34px;
+  font-weight: 800;
+}
+
+.time {
+  font-size: 60px;
+  font-weight: 300;
+  letter-spacing: 6px;
+  line-height: 1.1;
+  margin: 70px 40px 36px;
+  font-variant-numeric: tabular-nums; /* 数字幅を揃える */
+  font-family: Arial, Helvetica, sans-serif;
+}
+
+.buttons {
+  display: flex;
+  gap: 18px;
+  margin-top: 70px;
+}
+
+.btn {
+  min-width: 130px;
+  height: 54px;
+  border: 2px solid #9a9a9a;
+  background: #e6e6e6;
+  color: #111;
+  font-size: 22px;
+  font-weight: 700;
+  border-radius: 3px;
+  cursor: pointer;
+}
+
+.btn:active:not(:disabled) {
+  transform: translateY(1px);
+}
+
+.btn:disabled {
+  background: #f4f4f4;
+  border-color: #d0d0d0;
+  color: #bdbdbd;
+  cursor: not-allowed;
+}
+
+@media screen and (max-width: 767px) {
+* {
+  box-sizing: border-box;
+}
+
+body {
+  margin: 0;
+  font-family: system-ui, -apple-system, "Segoe UI", Roboto, "Helvetica Neue",
+    Arial, "Noto Sans JP", "Hiragino Kaku Gothic ProN", Meiryo, sans-serif;
+  background: #fff;
+  color: #111;
+}
+
+.wrap {
+  padding: 16px;
+}
+
+.time {
+  font-size: 48px;
+  font-weight: 300;
+  letter-spacing: 4px;
+  line-height: 1.1;
+  margin: 70px 20px 70px;
+  font-variant-numeric: tabular-nums; /* 数字幅を揃える */
+  font-family: Arial, Helvetica, sans-serif;
+}
+
+.buttons {
+  display: flex;
+  flex-wrap: wrap;          /* ←折り返しOK */
+  gap: 12px;
+  margin-top: 0px;
+}
+
+.btn {
+  min-width: 0px;
+  height: 48px;
+  border: 2px solid #9a9a9a;
+  background: #e6e6e6;
+  flex: 1 1 30%; 
+  color: #111;
+  font-size: 18px;
+  font-weight: 700;
+  border-radius: 3px;
+  cursor: pointer;
+}
+
+.btn:active:not(:disabled) {
+  transform: translateY(1px);
+}
+
+.btn:disabled {
+  background: #f4f4f4;
+  border-color: #d0d0d0;
+  color: #bdbdbd;
+  cursor: not-allowed;
+}
+
+}
+
+@media screen and (min-width: 768px) and (max-width: 1024px){
+* {
+  box-sizing: border-box;
+}
+
+body {
+  margin: 0;
+  font-family: system-ui, -apple-system, "Segoe UI", Roboto, "Helvetica Neue",
+    Arial, "Noto Sans JP", "Hiragino Kaku Gothic ProN", Meiryo, sans-serif;
+  background: #fff;
+  color: #111;
+}
+
+.wrap {
+  padding: 24px;
+}
+
+.time {
+  font-size: 48px;
+  font-weight: 300;
+  letter-spacing: 4px;
+  line-height: 1.1;
+  margin: 70px 20px 70px;
+  font-variant-numeric: tabular-nums; /* 数字幅を揃える */
+  font-family: Arial, Helvetica, sans-serif;
+}
+
+.buttons {
+  display: flex;
+  flex-wrap: nowrap;     /* ←折り返ししない（1行固定） */
+  gap: 18px;
+  margin-top: 0px;
+}
+
+.btn {
+  height: 54px;
+  border: 2px solid #9a9a9a;
+  background: #e6e6e6;
+  flex: 0 0 160px;        /* ←伸びない＋幅固定 */
+  color: #111;
+  font-size: 18px;
+  font-weight: 700;
+  border-radius: 3px;
+  cursor: pointer;
+}
+
+.btn:active:not(:disabled) {
+  transform: translateY(1px);
+}
+
+.btn:disabled {
+  background: #f4f4f4;
+  border-color: #d0d0d0;
+  color: #bdbdbd;
+  cursor: not-allowed;
+}
+
+}
